@@ -17,7 +17,7 @@ def reset_database():  # Define a helper that removes runtime database files for
         if candidate.exists():  # Check whether that runtime file currently exists.
             candidate.unlink()  # Delete the old runtime file so the next demonstration starts with an empty database.
 def build_demo_input():  # Define deterministic domain input that can be compared with the Week 6 relational model.
-    student = Student(student_id=1, name="Alex Student")  # Create the same example student used throughout the semester project.
+    student = Student(student_id=1, name="Samet Student")  # Create the same example student used throughout the semester project.
     assignments = [Assignment(assignment_id=101, title="Relational Data Model", deadline=date(2026, 10, 11), estimated_hours=3.0, priority=1), Assignment(assignment_id=102, title="SQLite Persistence", deadline=date(2026, 10, 13), estimated_hours=4.0, priority=2)]  # Create two assignments whose identifiers become relational primary keys.
     return student, assignments  # Return both deterministic input values to the composition root.
 def print_plan(plan):  # Define a presentation helper that displays generated plan items.

@@ -132,5 +132,5 @@ The coordinator returns a candidate `StudyPlan` even when reflection rejects it.
 - Week 8: completed - simulated Scrum planning, review, retrospective and XP/TDD overview.
 - Week 9: completed - SOLID refactoring and Factory/Adapter/Decorator patterns.
 - Week 10: completed - automated testing, TDD, acceptance checks and agent evaluation.
-- Week 11: completed locally - planning, reflection, coordination, memory evidence and Mermaid documentation.
+- Week 11: completed - planning, reflection, coordination, memory evidence and Mermaid documentation.
 

@@ -1,0 +1,22 @@
+WEEK 10 BASELINE TESTS
+Full discovery on the current Week 11 project runs 13 tests. This command
+runs only the nine preserved Week 10 baseline tests.
+
+COMMAND - COPY AND RUN:
+python -m unittest tests.test_acceptance_workflows tests.test_calendar_integration tests.test_planning_policy tests.test_system_planning -v
+
+EXPECTED OUTPUT - DO NOT TYPE IN POWERSHELL:
+test_given_calendar_outage_when_plan_requested_then_failure_is_controlled (tests.test_acceptance_workflows.AcceptanceWorkflowTests.test_given_calendar_outage_when_plan_requested_then_failure_is_controlled) ... ok
+test_given_no_assignments_when_plan_requested_then_agent_waits_for_input (tests.test_acceptance_workflows.AcceptanceWorkflowTests.test_given_no_assignments_when_plan_requested_then_agent_waits_for_input) ... ok
+test_given_valid_assignment_when_plan_requested_then_plan_completes (tests.test_acceptance_workflows.AcceptanceWorkflowTests.test_given_valid_assignment_when_plan_requested_then_plan_completes) ... ok
+test_decorator_preserves_calendar_failure (tests.test_calendar_integration.CalendarIntegrationTests.test_decorator_preserves_calendar_failure) ... ok
+test_factory_and_decorator_return_calendar_slots (tests.test_calendar_integration.CalendarIntegrationTests.test_factory_and_decorator_return_calendar_slots) ... ok
+test_caps_long_assignment_at_two_hours (tests.test_planning_policy.PlanningPolicyUnitTests.test_caps_long_assignment_at_two_hours) ... ok
+test_preserves_short_assignment_estimate (tests.test_planning_policy.PlanningPolicyUnitTests.test_preserves_short_assignment_estimate) ... ok
+test_rejects_negative_estimated_hours (tests.test_planning_policy.PlanningPolicyUnitTests.test_rejects_negative_estimated_hours) ... ok
+test_successful_plan_is_generated_and_persisted (tests.test_system_planning.StudyPlanningSystemTests.test_successful_plan_is_generated_and_persisted) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in <machine-dependent time>s
+
+OK
